@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [GEO Tracker by MentionMCP](https://geo.mentionmcp.com)
+
+- **Offers:** Tracks brand visibility and cited sources across 9 AI engines, compares competitors, runs recurring monitors and audits websites for GEO readiness. Paid subscription: Starter $29/mo, Pro $79/mo, Agency $199/mo
+- **Access:** Subscribe at https://geo.mentionmcp.com and create an API key in the dashboard. Add the Streamable HTTP endpoint https://geo.mentionmcp.com/api/mcp to an MCP client with the key as a Bearer token. Setup: https://geo.mentionmcp.com/mcp
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
