@@ -582,6 +582,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 18 tools to list, search, add, edit and practise words in the user's own Lexpad vocabulary notebook; quiz answers given in chat are recorded as practice and move each word's review schedule. Free on every Lexpad plan within fair-use limits
 - **Access:** Add `https://api.lexpad.app/mcp` as a custom connector in ChatGPT or Claude (or `claude mcp add --transport http lexpad https://api.lexpad.app/mcp`) and approve on a Lexpad page (OAuth 2.1 with PKCE); needs a free Lexpad account
 
+#### [Memory MCP by MentionMCP](https://mentionmcp.com/memory)
+
+- **Offers:** Persistent shared memory for Claude Code, Cursor, ChatGPT and Codex. Stores and retrieves decisions, rules and preferences with version history, and supports handoffs between sessions. Paid: $1/mo, billed as a one-time $6 payment for 6 months; included with any paid MentionMCP or GEO Tracker by MentionMCP plan
+- **Access:** Add the Streamable HTTP endpoint https://mentionmcp.com/api/memory-mcp to an MCP client and sign in with OAuth or use a MentionMCP API key. Setup: https://mentionmcp.com/memory
+
 ### Marketing & CRM
 
 #### [datavessel MCP](https://datavessel.io/mcp)
